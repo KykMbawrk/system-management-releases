@@ -1,0 +1,8 @@
+{
+  "note": "Downloads of the app files made by the maintainer's own release checks (download-back after publishing, the update check with the previous version's client, gateway tests). They are subtracted from GitHub's counters so the badge shows real downloads only. Releases not listed here count defaultPerFile for every .exe file.",
+  "defaultPerFile": 2,
+  "releases": {
+    "v1.0.1": { "System-Management-Setup-1.0.1.exe": 4, "System-Management-Portable-1.0.1.exe": 4 },
+    "v1.0.2": { "System-Management-Setup-1.0.2.exe": 3, "System-Management-Portable-1.0.2.exe": 3 }
+  }
+}

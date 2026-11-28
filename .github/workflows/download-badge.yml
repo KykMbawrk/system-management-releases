@@ -1,0 +1,49 @@
+name: Download badge
+
+# Real download count for the README badge: app files only, without the
+# maintainer's own release checks. The number is kept in the "badges" branch.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-badge
+  cancel-in-progress: false
+
+jobs:
+  badge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Count real downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/count_downloads.py > /tmp/downloads.json && cat /tmp/downloads.json
+
+      - name: Publish to the badges branch
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin badges > /dev/null; then
+            git fetch --depth 1 origin badges
+            git switch badges
+          else
+            git switch --orphan badges
+            git rm -rf --quiet . || true
+          fi
+          cp /tmp/downloads.json downloads.json
+          git add downloads.json
+          if git diff --cached --quiet; then
+            echo "Download count unchanged"
+            exit 0
+          fi
+          git commit --quiet -m "Update download count"
+          git push origin badges

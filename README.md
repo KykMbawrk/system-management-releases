@@ -11,7 +11,7 @@ Every risky action runs only after a review and your confirmation. Updates insta
 
 [![Latest version](https://img.shields.io/github/v/release/KykMbawrk/system-management-releases?label=version&color=0ea5e9&style=for-the-badge)](https://github.com/KykMbawrk/system-management-releases/releases/latest)
 [![Windows 10 / 11](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4?style=for-the-badge&logo=windows&logoColor=white)](#-requirements)
-[![Downloads](https://img.shields.io/github/downloads/KykMbawrk/system-management-releases/total?label=downloads&color=22c55e&style=for-the-badge)](https://github.com/KykMbawrk/system-management-releases/releases)
+[![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FKykMbawrk%2Fsystem-management-releases%2Fbadges%2Fdownloads.json&style=for-the-badge)](https://github.com/KykMbawrk/system-management-releases/releases)
 
 ### [⬇️ Download the latest version](https://github.com/KykMbawrk/system-management-releases/releases/latest)
 
