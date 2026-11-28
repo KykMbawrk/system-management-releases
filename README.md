@@ -17,7 +17,22 @@ Every risky action runs only after a review and your confirmation. Updates insta
 
 <sub>On the release page, use the <b>Download</b> buttons at the top: the <b>installer</b> or the <b>portable</b> version</sub>
 
+[Questions and ideas](https://github.com/KykMbawrk/system-management-releases/discussions) · [Report a bug](https://github.com/KykMbawrk/system-management-releases/issues/new/choose) · [Security policy](SECURITY.md)
+
 </div>
+
+---
+
+## 📸 Screenshots
+
+| | |
+|---|---|
+| ![PC Overview: hardware, health and system information](docs/screenshots/overview.png) | ![Sensors: temperatures with live history](docs/screenshots/sensors.png) |
+| **PC Overview** — hardware, health and system information | **Sensors** — temperatures, load, fans and power in real time |
+| ![Disk Cleanup: tasks with risk levels and estimates](docs/screenshots/cleanup.png) | ![Cooling: a Board / Manual switch for every fan](docs/screenshots/cooling.png) |
+| **Disk Cleanup** — every task with its risk level and size | **Cooling** — a Board / Manual switch for every fan |
+| ![Schedule: create a cleanup profile](docs/screenshots/schedule-profile.png) | ![Drive details: SMART health](docs/screenshots/drive-details.png) |
+| **Schedule** — create a cleanup profile right in the schedule window | **Details** — SMART health of the drive |
 
 ---
 
@@ -27,7 +42,7 @@ Every risky action runs only after a review and your confirmation. Updates insta
 
 | | |
 |---|---|
-| **PC Overview** | CPU, motherboard, graphics card, memory, drives and system status on one screen. Copy or export the report. A readiness check shows whether everything the app needs is in place — and what to do if it isn't. |
+| **PC Overview** | CPU, motherboard, graphics card, memory, drives and system status on one screen. Copy or export the report. **Details** shows SMART for the drive (health, remaining life, temperature limits, data written, power-on hours) and the memory modules with their SPD timings. A readiness check shows whether everything the app needs is in place — and what to do if it isn't. |
 | **Sensors** | Temperatures, load, fans, power and network in real time, with 60-second and 5-minute charts. Overheating alerts with a shared threshold or a separate one for each sensor. Export to CSV. |
 | **Monitors** | Connected displays with their resolution and refresh rate; the **Identify** button shows which screen is which. New display settings are applied on trial: unless you confirm them, the previous ones come back after a few seconds. |
 
@@ -35,8 +50,8 @@ Every risky action runs only after a review and your confirmation. Updates insta
 
 | | |
 |---|---|
-| **Disk Cleanup** | Temporary files, app caches, Windows maintenance and compression. Ready-made **Recommended** and **Maximum cleanup** presets. Scan and review first, then confirm — **nothing is deleted without your consent**. A report for every run. |
-| **Schedule** | Automatic cleanup on a schedule, without opening the window, with the task profile you choose. A separate lightweight schedule just for app caches — fine to run every day. |
+| **Disk Cleanup** | Temporary files, app caches, Windows maintenance and compression. Ready-made **Recommended** and **Maximum cleanup** presets. Scan and review first, then confirm — **nothing is deleted without your consent**. While it runs, the top bar shows the current task, the percent and its place in the queue on any tab. A report for every run. |
+| **Schedule** | Automatic cleanup on a schedule, without opening the window, with the task profile you choose — a cleanup profile can be created and edited right in the schedule window. A separate lightweight schedule just for app caches — fine to run every day. |
 | **Data Transfer** | Move large folders to another local NTFS drive: a link stays in the old place, so programs notice nothing. Checks before the move, and you can move a folder back at any time. |
 | **Explorer** | A file manager with full rights: sees hidden and system items, batch rename, finds the largest files and folders, attributes and ownership. Protected system folders can't be changed — not even by accident. |
 | **Restore** | Windows restore point, undoing compression, bringing back Windows settings disabled by the cleanup, a journal of completed actions and moving transferred folders back. Each operation runs separately. |
@@ -52,7 +67,7 @@ Every risky action runs only after a review and your confirmation. Updates insta
 
 | | |
 |---|---|
-| **Cooling** | Motherboard fan control: calibration, **Quiet 30%**, **Balanced 50%** and **Maximum 100%** presets, your own presets and curves, pump marking. Manual control lasts only while the app is open; one button returns control to the board (BIOS/UEFI). Graphics cards are not touched. |
+| **Cooling** | Motherboard fan control: calibration, **Quiet 30%**, **Balanced 50%** and **Maximum 100%** presets, your own presets and curves, pump marking. Every fan has a **Board / Manual** switch: in board mode BIOS/UEFI keeps control and the slider only shows its value. Manual control lasts only while the app is open; one button returns control to the board (BIOS/UEFI). Graphics cards are not touched. |
 | **Power Management** | Shutdown or restart timer (15–120 minutes), lock, sleep, hibernate, sign out. Power plans, including the hidden **Ultimate Performance**. Restart to BIOS/UEFI, one-time Safe Mode, battery wear report. |
 
 ### ⚙️ Settings
@@ -83,6 +98,13 @@ The gear icon at the bottom of the sidebar: English and Russian interface; light
 > [!NOTE]
 > The files are not signed with a publisher certificate yet, so Windows may show "Unknown publisher".
 > Click **More info → Run anyway**. The SHA-256 checksum of every file is listed on its release page.
+
+## 🤝 Feedback
+
+- **Questions and ideas** — [Discussions](https://github.com/KykMbawrk/system-management-releases/discussions).
+- **Something does not work** — [open an issue](https://github.com/KykMbawrk/system-management-releases/issues/new/choose); the form asks for the app version, edition and Windows version.
+- **A security problem** — report it privately, see the [security policy](SECURITY.md).
+- **Third-party components and their licenses** — [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## 💻 Requirements
 
