@@ -1,0 +1,37 @@
+name: Feature request
+description: Suggest an idea or an improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would it solve?
+      description: Describe the situation where the app does not help you today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How would you like it to work?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Section of the app
+      options:
+        - PC Overview
+        - Sensors
+        - Monitors
+        - Disk Cleanup
+        - Data Transfer
+        - Explorer
+        - Applications
+        - Startup
+        - Cooling
+        - Power Management
+        - Restore
+        - Schedule
+        - Settings / Updates
+        - Other
