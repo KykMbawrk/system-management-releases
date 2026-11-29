@@ -6,7 +6,7 @@
 
 **Windows PC maintenance and monitoring — in one window**
 
-Sensors and fans, disk cleanup, data transfer, apps and startup, power and recovery.
+Sensors and fans, processor energy efficiency, disk cleanup, data transfer, apps and startup, power and recovery.
 Every risky action runs only after a review and your confirmation. Updates install in one click.
 
 [![Latest version](https://img.shields.io/github/v/release/KykMbawrk/system-management-releases?label=version&color=0ea5e9&style=for-the-badge)](https://github.com/KykMbawrk/system-management-releases/releases/latest)
@@ -33,6 +33,8 @@ Every risky action runs only after a review and your confirmation. Updates insta
 | **Disk Cleanup** — every task with its risk level and size | **Cooling** — a Board / Manual switch for every fan |
 | ![Schedule: create a cleanup profile](docs/screenshots/schedule-profile.png) | ![Drive details: SMART health](docs/screenshots/drive-details.png) |
 | **Schedule** — create a cleanup profile right in the schedule window | **Details** — SMART health of the drive |
+| ![Energy efficiency: processor modes with measured frequency and power](docs/screenshots/energy.png) | |
+| **Energy efficiency** — processor modes with the measured frequency and power of each | |
 
 ---
 
@@ -68,6 +70,7 @@ Every risky action runs only after a review and your confirmation. Updates insta
 | | |
 |---|---|
 | **Cooling** | Motherboard fan control: calibration, **Quiet 30%**, **Balanced 50%** and **Maximum 100%** presets, your own presets and curves, pump marking. Every fan has a **Board / Manual** switch: in board mode BIOS/UEFI keeps control and the slider only shows its value. Manual control lasts only while the app is open; one button returns control to the board (BIOS/UEFI). Graphics cards are not touched. |
+| **Energy efficiency** | Less heat, noise and power draw: **Quiet**, **Eco**, **Balanced**, **Max** and **Auto** processor modes, a maximum frequency slider and turbo boost. Idle parking and parking under load, slowing down background programs like Task Manager's efficiency mode. A built-in CPU test measures the frequency, peak power and savings of every step. The original power plan values are saved before the first change, and **Restore original** brings them back; you choose whether the mode stays after the app closes. |
 | **Power Management** | Shutdown or restart timer (15–120 minutes), lock, sleep, hibernate, sign out. Power plans, including the hidden **Ultimate Performance**. Restart to BIOS/UEFI, one-time Safe Mode, battery wear report. |
 
 ### ⚙️ Settings
