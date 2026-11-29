@@ -75,7 +75,9 @@ Every risky action runs only after a review and your confirmation. Updates insta
 
 ### ⚙️ Settings
 
-The gear icon at the bottom of the sidebar: English and Russian interface; light, dark or system theme; one-click updates, What's New, diagnostics, logs, export and import of settings, PowerShell and Windows Terminal updates, settings reset.
+The gear icon at the bottom of the sidebar: English and Russian interface; light, dark or system theme; what closing the window does — ask, minimize to tray or close the app; one-click updates, What's New, diagnostics, logs, export and import of settings, PowerShell and Windows Terminal updates, settings reset.
+
+**Minimize to tray.** Closing the window asks **Minimize to tray?** with a **Do not ask again** checkbox. In the tray the app keeps running — Energy efficiency modes and manual fan control stay on; click the icon to open the window, right-click for **Open** and **Exit**.
 
 ---
 
