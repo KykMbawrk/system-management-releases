@@ -44,7 +44,7 @@ Every risky action runs only after a review and your confirmation. Updates insta
 
 | | |
 |---|---|
-| **PC Overview** | CPU, motherboard, graphics card, memory, drives and system status on one screen. Copy or export the report. **Details** shows SMART for the drive (health, remaining life, temperature limits, data written, power-on hours) and the memory modules with their SPD timings. A readiness check shows whether everything the app needs is in place — and what to do if it isn't. |
+| **PC Overview** | CPU, motherboard, graphics card, memory, drives and system status on one screen. **Details** shows SMART for the drive (health, remaining life, temperature limits, data written, power-on hours) and the memory modules with their SPD timings. A readiness check shows whether everything the app needs is in place — and what to do if it isn't. |
 | **Sensors** | Temperatures, load, fans, power and network in real time, with 60-second and 5-minute charts. Overheating alerts with a shared threshold or a separate one for each sensor. Export to CSV. |
 | **Monitors** | Connected displays with their resolution and refresh rate; the **Identify** button shows which screen is which. New display settings are applied on trial: unless you confirm them, the previous ones come back after a few seconds. |
 
@@ -52,30 +52,30 @@ Every risky action runs only after a review and your confirmation. Updates insta
 
 | | |
 |---|---|
-| **Disk Cleanup** | Temporary files, app caches, Windows maintenance and compression. Ready-made **Recommended** and **Maximum cleanup** presets. Scan and review first, then confirm — **nothing is deleted without your consent**. While it runs, the top bar shows the current task, the percent and its place in the queue on any tab. A report for every run. |
-| **Schedule** | Automatic cleanup on a schedule, without opening the window, with the task profile you choose — a cleanup profile can be created and edited right in the schedule window. A separate lightweight schedule just for app caches — fine to run every day. |
+| **Disk Cleanup** | Temporary files of every user, app caches, Windows maintenance and compression. Windows' own Disk Cleanup runs with all of its categories except your **Downloads** folder. Ready-made **Recommended** and **Maximum cleanup** presets. Scan and review first, then confirm — **nothing is deleted without your consent**. While it runs, the top bar shows the current task, the percent and its place in the queue on any tab. A report for every run. |
+| **Schedule** | Automatic cleanup on a schedule, without opening the window, with the task profile you choose — a cleanup profile can be created, edited and deleted right in the schedule window. A separate lightweight schedule just for app caches — fine to run every day. |
 | **Data Transfer** | Move large folders to another local NTFS drive: a link stays in the old place, so programs notice nothing. Checks before the move, and you can move a folder back at any time. |
 | **Explorer** | A file manager with full rights: sees hidden and system items, batch rename, finds the largest files and folders, attributes and ownership. Protected system folders can't be changed — not even by accident. |
-| **Restore** | Windows restore point, undoing compression, bringing back Windows settings disabled by the cleanup, a journal of completed actions and moving transferred folders back. Each operation runs separately. |
+| **Restore** | Windows restore point, undoing compression, bringing back Windows settings disabled by the cleanup, a journal of completed actions and moving transferred folders back. Each operation runs separately; answers to common questions are right there. |
 
 ### 📦 Apps & Startup
 
 | | |
 |---|---|
-| **Applications** | Installed programs and their removal together with leftovers in AppData and the registry; built-in Windows apps. |
+| **Applications** | Installed programs and their removal together with leftovers in AppData and the registry — leftovers are searched as soon as you tick a program, and **Check Residual Junk** opens right in the app. Windows components such as Edge and OneDrive; built-in Windows apps — the ones Windows needs are not listed and can't be removed. |
 | **Startup** | Startup programs, scheduled tasks and third-party services. Disabling is a safe action that you can undo at any time. |
 
 ### 🌡️ Hardware & Cooling
 
 | | |
 |---|---|
-| **Cooling** | Motherboard fan control: calibration, **Quiet 30%**, **Balanced 50%** and **Maximum 100%** presets, your own presets and curves, pump marking. Every fan has a **Board / Manual** switch: in board mode BIOS/UEFI keeps control and the slider only shows its value. Manual control lasts only while the app is open; one button returns control to the board (BIOS/UEFI). Graphics cards are not touched. |
-| **Energy efficiency** | Less heat, noise and power draw: **Quiet**, **Eco**, **Balanced**, **Max** and **Auto** processor modes, a maximum frequency slider and turbo boost. Idle parking and parking under load, slowing down background programs like Task Manager's efficiency mode. A built-in CPU test measures the frequency, peak power and savings of every step. The original power plan values are saved before the first change, and **Restore original** brings them back; you choose whether the mode stays after the app closes. |
+| **Cooling** | Motherboard fan control: calibration, **Quiet 30%**, **Balanced 50%** and **Maximum 100%** presets, your own presets and curves. Fans get readable numbered names — **CPU Fan**, **Case Fan 2**, **Pump** — and **Find fans** spins quiet connectors up for 5 seconds to show what is plugged in. Every fan has a **Board / Manual** switch: in board mode BIOS/UEFI keeps control and the slider only shows its value. Manual control lasts only while the app is open; one button returns control to the board (BIOS/UEFI). Graphics cards are not touched. |
+| **Energy efficiency** | Less heat, noise and power draw: **Quiet**, **Eco**, **Balanced**, **Max** and **Auto** processor modes, a maximum frequency slider and turbo boost. Idle parking and parking under load, slowing down background programs like Task Manager's efficiency mode. A built-in CPU test measures the frequency, peak power and savings of every step. The original power plan values are saved before the first change, and **Restore original** brings them back; you choose whether the mode stays after the app closes and which Windows power plan to switch to then. |
 | **Power Management** | Shutdown or restart timer (15–120 minutes), lock, sleep, hibernate, sign out. Power plans, including the hidden **Ultimate Performance**. Restart to BIOS/UEFI, one-time Safe Mode, battery wear report. |
 
 ### ⚙️ Settings
 
-The gear icon at the bottom of the sidebar: English and Russian interface; light, dark or system theme; what closing the window does — ask, minimize to tray or close the app; one-click updates, What's New, diagnostics, logs, export and import of settings, PowerShell and Windows Terminal updates, settings reset.
+The gear icon at the bottom of the sidebar: English and Russian interface; light, dark or system theme; interface scale (Auto or 80–150 %); what closing the window does — ask, minimize to tray or close the app; one-click updates, What's New, diagnostics, logs, export and import of settings, PowerShell and Windows Terminal updates, settings reset.
 
 **Minimize to tray.** Closing the window asks **Minimize to tray?** with a **Do not ask again** checkbox. In the tray the app keeps running — Energy efficiency modes and manual fan control stay on; click the icon to open the window, right-click for **Open** and **Exit**.
 
