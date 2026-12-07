@@ -29,8 +29,8 @@ Every risky action runs only after a review and your confirmation. Updates insta
 |---|---|
 | ![PC Overview: hardware, health and system information](docs/screenshots/overview.png) | ![Sensors: temperatures with live history](docs/screenshots/sensors.png) |
 | **PC Overview** — hardware, health and system information | **Sensors** — temperatures, load, fans and power in real time |
-| ![Disk Cleanup: tasks with risk levels and estimates](docs/screenshots/cleanup.png) | ![Cooling: a Board / Manual switch for every fan](docs/screenshots/cooling.png) |
-| **Disk Cleanup** — every task with its risk level and size | **Cooling** — a Board / Manual switch for every fan |
+| ![Disk Cleanup: tasks with risk levels and estimates](docs/screenshots/cleanup.png) | ![Cooling: an Auto / Manual switch for every fan](docs/screenshots/cooling.png) |
+| **Disk Cleanup** — every task with its risk level and size | **Cooling** — an Auto / Manual switch for every fan |
 | ![Schedule: create a cleanup profile](docs/screenshots/schedule-profile.png) | ![Drive details: SMART health](docs/screenshots/drive-details.png) |
 | **Schedule** — create a cleanup profile right in the schedule window | **Details** — SMART health of the drive |
 | ![Energy efficiency: processor modes with measured frequency and power](docs/screenshots/energy.png) | |
@@ -62,30 +62,30 @@ Every risky action runs only after a review and your confirmation. Updates insta
 
 | | |
 |---|---|
-| **Applications** | Installed programs and their removal together with leftovers in AppData and the registry — leftovers are searched as soon as you tick a program, and **Check Residual Junk** opens right in the app. Windows components such as Edge and OneDrive; built-in Windows apps — the ones Windows needs are not listed and can't be removed. |
+| **Applications** | Installed programs and their removal together with leftovers in AppData and the registry — leftovers are searched as soon as you tick a program, and **Find Leftovers** opens the **Leftover Files Check** window right in the app. Windows components such as Edge and OneDrive; built-in Windows apps — the ones Windows needs are not listed and can't be removed. |
 | **Startup** | Startup programs, scheduled tasks and third-party services. Disabling is a safe action that you can undo at any time. |
 
 ### 🌡️ Hardware & Cooling
 
 | | |
 |---|---|
-| **Cooling** | Motherboard fan control: calibration, **Quiet 30%**, **Balanced 50%** and **Maximum 100%** presets, your own presets and curves. Fans get readable numbered names — **CPU Fan**, **Case Fan 2**, **Pump** — and **Find fans** spins quiet connectors up for 5 seconds to show what is plugged in. Every fan has a **Board / Manual** switch: in board mode BIOS/UEFI keeps control and the slider only shows its value. Manual control lasts only while the app is open; one button returns control to the board (BIOS/UEFI). Graphics cards are not touched. |
+| **Cooling** | Motherboard fan control: calibration, **Quiet (30%)**, **Balanced (50%)** and **Maximum (100%)** presets, your own presets and curves. Fans get readable numbered names — **CPU Fan**, **Case Fan 2**, **Pump** — and **Find fans** spins quiet connectors up for 5 seconds to show what is plugged in. Every fan has an **Auto / Manual** switch: in **Auto** mode the motherboard (BIOS/UEFI) keeps control and the slider only shows its value. Manual control lasts only while the app is open; one button returns control to the board (BIOS/UEFI). Graphics cards are not touched. |
 | **Energy efficiency** | Less heat, noise and power draw: **Quiet**, **Eco**, **Balanced**, **Max** and **Auto** processor modes, a maximum frequency slider and turbo boost. Idle parking and parking under load, slowing down background programs like Task Manager's efficiency mode. A built-in CPU test measures the frequency, peak power and savings of every step. The original power plan values are saved before the first change, and **Restore original** brings them back; you choose whether the mode stays after the app closes and which Windows power plan to switch to then. |
 | **Power Management** | Shutdown or restart timer (15–120 minutes), lock, sleep, hibernate, sign out. Power plans, including the hidden **Ultimate Performance**. Restart to BIOS/UEFI, one-time Safe Mode, battery wear report. |
 
 ### ⚙️ Settings
 
-The gear icon at the bottom of the sidebar: English and Russian interface; light, dark or system theme; interface scale (Auto or 80–150 %); what closing the window does — ask, minimize to tray or close the app; one-click updates, What's New, diagnostics, logs, export and import of settings, PowerShell and Windows Terminal updates, settings reset.
+The gear icon at the bottom of the sidebar: English and Russian interface; light, dark or system theme; interface scale (Auto or 80–150 %); what closing the window does — ask, minimize to the notification area or exit the app; automatic update checks and one-click updates, What's New, diagnostics, logs, export and import of settings, PowerShell and Windows Terminal updates, settings reset.
 
-**Minimize to tray.** Closing the window asks **Minimize to tray?** with a **Do not ask again** checkbox. In the tray the app keeps running — Energy efficiency modes and manual fan control stay on; click the icon to open the window, right-click for **Open** and **Exit**.
+**Minimize to the notification area.** Closing the window asks **Minimize to the notification area?** with **Minimize** and **Exit** buttons and a **Do not ask again** checkbox. In the notification area the app keeps running — Energy efficiency modes and manual fan control stay on; click the icon to open the window, right-click for **Open System Management** and **Exit**.
 
 ---
 
 ## 🔒 Security and updates
 
 - **Signed updates.** The app verifies every update with the developer's signature (ECDSA P-256) and every file by size and SHA-256. A forged, damaged or outdated update is rejected.
-- **One-click updates.** When a new version is out, the app asks **Update now?** and does the rest by itself: downloads, verifies, installs and restarts — for both the installed and the portable version. A portable copy updates in place — the same file under the same name — so your shortcuts keep working; a progress bar shows how far the update is. A running folder transfer or cleanup is never cut short: the restart waits for it.
-- **Nothing without asking.** The app checks for updates, but downloads and installs one only after you answer **Update now?**
+- **One-click updates.** The app checks for updates at every start and once a day while it is running. When a new version is out, it asks **Install System Management X?** (if the window is minimized to the notification area, a notification appears at the app icon first); choose **Update**, and it does the rest by itself: downloads, verifies, installs and restarts — for both the installed and the portable version. A portable copy updates in place — the same file under the same name — so your shortcuts keep working; a progress bar shows how far the update is. A running folder transfer or cleanup is never cut short: the restart waits for it.
+- **Nothing without asking.** The app checks for updates, but downloads and installs one only after you choose **Update**.
 - **No vulnerable drivers.** The old WinRing0 driver has been removed completely. Full access to motherboard sensors uses the optional, Microsoft-signed [PawnIO](https://pawnio.eu/) driver; without it the app still works and honestly shows which sensors are unavailable instead of false zeros.
 - **Protection against mistakes.** System folders are protected from changes, risky actions need a separate confirmation, and most changes can be undone in **Restore**.
 
@@ -135,7 +135,7 @@ Direct access to the motherboard controller needs the PawnIO driver. It's option
 <details>
 <summary><b>How do I update the portable version?</b></summary>
 
-Since version 1.0.3 it updates itself: when the app finds a new version, it asks **Update now?** — confirm, and it downloads the new version, verifies it, replaces its own file in place — the same file under the same name, so your shortcuts keep working — and restarts. To check right away: **Settings → App Update → Check for Updates**.
+Since version 1.0.3 it updates itself: when the app finds a new version, it asks **Install System Management X?** — choose **Update**, and it downloads the new version, verifies it, replaces its own file in place — the same file under the same name, so your shortcuts keep working — and restarts. To check right away: **Settings → App Update → Check for Updates**.
 
 Version 1.0.2 and earlier: **Check for Updates**, then **Download** — the new file is saved to your **Downloads** folder; close the app and replace the old file with it, or simply run the new one.
 </details>
