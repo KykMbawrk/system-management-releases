@@ -13,9 +13,9 @@ Every risky action runs only after a review and your confirmation. Updates insta
 [![Windows 10 / 11](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4?style=for-the-badge&logo=windows&logoColor=white)](#-requirements)
 [![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FKykMbawrk%2Fsystem-management-releases%2Fbadges%2Fdownloads.json&style=for-the-badge)](https://github.com/KykMbawrk/system-management-releases/releases)
 
-### [⬇️ Download the latest version](https://github.com/KykMbawrk/system-management-releases/releases/latest)
+<a href="https://github.com/KykMbawrk/system-management-releases/releases/latest"><img src="https://img.shields.io/github/v/release/KykMbawrk/system-management-releases?label=Download&color=16a34a&labelColor=15803d&style=for-the-badge" height="48" alt="Download the latest version"></a>
 
-<sub>On the release page, use the <b>Download</b> buttons at the top: the <b>installer</b> or the <b>portable</b> version</sub>
+<sub>Opens the latest release: choose the <b>installer</b> or the <b>portable</b> version</sub>
 
 [Questions and ideas](https://github.com/KykMbawrk/system-management-releases/discussions) · [Report a bug](https://github.com/KykMbawrk/system-management-releases/issues/new/choose) · [Security policy](SECURITY.md)
 
