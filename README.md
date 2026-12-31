@@ -29,8 +29,8 @@ Every risky action runs only after a review and your confirmation. Updates insta
 |---|---|
 | ![PC Overview: hardware, health and system information](docs/screenshots/overview.png) | ![Sensors: temperatures with live history](docs/screenshots/sensors.png) |
 | **PC Overview** — hardware, health and system information | **Sensors** — temperatures, load, fans and power in real time |
-| ![Disk Cleanup: tasks with their sizes](docs/screenshots/cleanup.png) | ![Cooling: an Auto / Manual switch for every fan](docs/screenshots/cooling.png) |
-| **Disk Cleanup** — every task with its size | **Cooling** — an Auto / Manual switch for every fan |
+| ![Disk Cleanup: tasks with their sizes](docs/screenshots/cleanup.png) | ![Cooling: Auto, Manual or Curve mode for every fan](docs/screenshots/cooling.png) |
+| **Disk Cleanup** — every task with its size | **Cooling** — Auto, Manual or Curve mode for every fan |
 | ![Schedule: create a cleanup profile](docs/screenshots/schedule-profile.png) | ![Drive details: SMART health](docs/screenshots/drive-details.png) |
 | **Schedule** — create a cleanup profile right in the schedule window | **Details** — SMART health of the drive |
 | ![Energy efficiency: processor modes with measured frequency and power](docs/screenshots/energy.png) | |
