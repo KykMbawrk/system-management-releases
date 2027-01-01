@@ -79,7 +79,7 @@ The gear icon at the bottom of the sidebar: English and Russian interface; light
 
 **Start with Windows.** The app can start when you sign in; by default only its icon appears in the notification area.
 
-**Minimize to the notification area.** Closing the window asks **Minimize to the notification area?** with **Minimize** and **Exit** buttons and a **Do not ask again** checkbox. In the notification area the app keeps running — Energy efficiency modes and manual fan control stay on; click the icon to open the window, right-click for **Open System Management**, the **Energy efficiency** switch, the processor modes (**Quiet**, **Eco**, **Balanced**, **Max**, **Auto**; the active one is marked) and **Exit**. If a cleanup, a data transfer or an uninstall is running, the app offers to wait for it or to interrupt it before it closes.
+**Minimize to the notification area.** Closing the window asks **Minimize to the notification area?** with **Minimize** and **Exit** buttons and a **Do not ask again** checkbox. The icon is in the notification area from the start of the app; if closing the window is set to exit the app, the icon is not shown. In the notification area the app keeps running — Energy efficiency modes and manual fan control stay on; click the icon to open the window, right-click for **Open System Management**, the **Energy efficiency** switch, the processor modes (**Quiet**, **Eco**, **Balanced**, **Max**, **Auto**; the active one is marked) and **Exit**. If a cleanup, a data transfer or an uninstall is running, the app offers to wait for it or to interrupt it before it closes.
 
 ---
 
@@ -101,6 +101,7 @@ The gear icon at the bottom of the sidebar: English and Russian interface; light
 | Setup | Installs into your user profile; desktop shortcut optional | None — a single file you can even carry on a USB stick |
 | Updates | One click: the app downloads, installs and restarts itself | One click: the app replaces its own file in place (same name — shortcuts keep working) and restarts |
 | First start | Normal | Slower: the app unpacks itself (~1 GB) into `%LOCALAPPDATA%`, after that it starts right away |
+| Uninstalling | Windows **Settings → Apps**. The app's scheduled tasks are deleted and the original processor settings are restored; the app settings are kept | See [How do I remove the portable version?](#-faq) |
 
 > [!NOTE]
 > The files are not signed with a publisher certificate yet, so Windows may show "Unknown publisher".
@@ -140,6 +141,12 @@ Direct access to the motherboard controller needs the PawnIO driver. It's option
 Since version 1.0.3 it updates itself: when the app finds a new version, it asks **Install System Management X?** — choose **Update**, and it downloads the new version, verifies it, replaces its own file in place — the same file under the same name, so your shortcuts keep working — and restarts. To check right away: **Settings → App Update → Check for Updates**.
 
 Version 1.0.2 and earlier: **Check for Updates**, then **Download** — the new file is saved to your **Downloads** folder; close the app and replace the old file with it, or simply run the new one.
+</details>
+
+<details>
+<summary><b>How do I remove the portable version?</b></summary>
+
+First undo what the app keeps in Windows: turn off the cleanup schedules in **Schedule**, turn off **Start System Management when signing in to Windows** in **Settings**, and turn off the **Energy efficiency** section — that restores the original processor settings. Then exit the app and delete its file and the `%LOCALAPPDATA%\SystemManagementPortableRuntime` folder with the unpacked files.
 </details>
 
 <details>
